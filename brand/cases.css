@@ -144,3 +144,5 @@
 @media(max-width:700px){.case-carousel-controls{flex-wrap:nowrap;gap:8px}.case-carousel-controls .case-group-label{flex:1;line-height:1.35}}
 
 .title-new-line{display:block}
+
+.case-home .hero-resume{margin-top:20px;font-size:16px}.hero-resume a{text-decoration:underline;text-underline-offset:4px}
