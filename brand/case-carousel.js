@@ -19,3 +19,5 @@ document.querySelectorAll('#lyubo-press .carousel-track').forEach(track=>{
  track.addEventListener('pointercancel',()=>down=false);
  track.addEventListener('dragstart',e=>e.preventDefault());
 });
+
+const viewSwitch=document.querySelector('.portfolio-view-switch');if(viewSwitch){const setView=view=>{document.body.dataset.portfolioView=view;viewSwitch.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.view===view)));};viewSwitch.addEventListener('click',event=>{const button=event.target.closest('button[data-view]');if(button)setView(button.dataset.view);});setView('projects');}
