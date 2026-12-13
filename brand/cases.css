@@ -146,3 +146,9 @@
 .title-new-line{display:block}
 
 .case-home .hero-resume{margin-top:20px;font-size:16px}.hero-resume a{text-decoration:underline;text-underline-offset:4px}
+
+/* Compact, consistent typography above the case catalogue. */
+.case-home .home-hero h1{font-size:clamp(32px,3.8vw,48px);line-height:1.12;letter-spacing:-.04em}
+.case-home .home-hero .hero-subtitle{font-size:16px;line-height:1.5;margin-top:18px}
+.case-home .hero-resume,.case-home .identity,.case-home .case-group-label,.case-home .header-inner,.case-home .nav-contact{font-size:14px}
+.case-home .hero-resume{margin-top:16px}
